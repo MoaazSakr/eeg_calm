@@ -1,0 +1,54 @@
+name: EEG_Calm
+description: A Flutter project for EEG monitoring and calmness.
+publish_to: 'none' 
+version: 1.0.0+1
+
+# ⬇️⬇️ (1) الإعدادات الخاصة بـ Logo (تأكد أن المسار صحيح) ⬇️⬇️
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/EEG_Calm_logo2.jpg" # ❗️ تأكد من أن هذا المسار صحيح
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' 
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  cupertino_icons: ^1.0.2
+
+  # --- Firebase ---
+  firebase_core: ^3.0.0 
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.0
+  
+  # --- أدوات (Utilities) ---
+  intl: ^0.19.0 
+  permission_handler: ^11.0.0 
+  provider: ^6.1.5+1 
+
+  # --- الواجهة (UI) ---
+  fl_chart: ^0.68.0 
+  flutter_blue_plus: ^1.1.2 # ❗️ للبلوتوث
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  # ⬇️⬇️ (2) الحزمة الخاصة بإنشاء اللوجو ⬇️⬇️
+  flutter_launcher_icons: ^0.13.1 
+
+  flutter_lints: ^3.0.0
+  
+  # --- حزم الاختبار ---
+  mockito: ^5.4.0
+  firebase_auth_mocks: ^0.14.2
+
+flutter:
+  uses-material-design: true
+  
+  # ❗️(تأكد من إلغاء التعليق عن مجلد الأيقونة)
+  assets:
+  #   - assets/images/
+     - assets/ # <--- إلغاء التعليق عن هذا السطر

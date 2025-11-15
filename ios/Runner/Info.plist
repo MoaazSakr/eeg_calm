@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Eeg Calm</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>eeg_calm</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+
+<!-- 1. إذن البلوتوث (مطلوب لجهاز EEG) -->
+<!-- 
+  لماذا؟: يجب أن تشرح للمستخدم لماذا تريد استخدام البلوتوث.
+  النص داخل <string> سيظهر للمستخدم.
+-->
+<key>NSBluetoothAlwaysUsageDescription</key>
+<string>تطبيقنا يستخدم البلوتوث للاتصال بجهاز EEG الخاص بك لمراقبة نشاط الدماغ.</string>
+<key>NSBluetoothPeripheralUsageDescription</key>
+<string>تطبيقنا يستخدم البلوتوث للاتصال بجهاز EEG الخاص بك لمراقبة نشاط الدماغ.</string>
+
+
+<!-- 2. إذن الموقع (مطلوب للبحث عن BLE) -->
+<!-- 
+  لماذا؟: نظام iOS يتطلب إذن الموقع للبحث عن أجهزة Bluetooth Low Energy (BLE).
+-->
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>هذا التطبيق يتطلب إذن الموقع للبحث عن أجهزة البلوتوث القريبة (BLE).</string>
+<key>NSLocationAlwaysUsageDescription</key>
+<string>هذا التطبيق يتطلب إذن الموقع للبحث عن أجهزة البلوتوث القريبة (BLE).</string>
+
+
+<!-- 3. إذن تتبع النشاط (اختياري) -->
+<!-- 
+  لماذا؟: لاكتشاف التمارين أو أنماط النوم.
+-->
+<!--
+<key>NSMotionUsageDescription</key>
+<string>نحن نستخدم بيانات الحركة لاكتشاف التمارين وتحسين تحليل أنماط نومك.</string>
+-->
+	<key>CFBundleShortVersionString</key>
+	<string>$(FLUTTER_BUILD_NAME)</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+</dict>
+</plist>
